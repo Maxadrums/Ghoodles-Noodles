@@ -1,0 +1,418 @@
+{
+ "key": "ghoodles",
+ "size_cm": {
+  "x": [-1267, 235],
+  "y": [-489, 784],
+  "z": [-21, 1496]
+ },
+ "doors": [
+  {
+   "part": "SM_D_ghoodles_door",
+   "hinge": [-12, -55, 18],
+   "open_degrees": -98,
+   "note": "front door, swings out"
+  },
+  {
+   "part": "SM_D_ghoodles_door2",
+   "hinge": [-748, 256, 18],
+   "open_degrees": 96,
+   "note": "back door, swings out"
+  }
+ ],
+ "lights": [
+  {
+   "name": "fire under the vat",
+   "at": [-215, 100, 75],
+   "color": [1, 0.36, 0.07],
+   "candela": 3.2,
+   "radius": 450
+  },
+  {
+   "name": "the soup",
+   "at": [-255, 200, 205],
+   "color": [1, 0.62, 0.16],
+   "candela": 3.4,
+   "radius": 550
+  },
+  {
+   "name": "Witty Worm",
+   "at": [-135, 355, 205],
+   "color": [1, 0.62, 0.34],
+   "candela": 3,
+   "radius": 340
+  },
+  {
+   "name": "grease fire",
+   "at": [-432, 335, 175],
+   "color": [1, 0.45, 0.1],
+   "candela": 4.2,
+   "radius": 450
+  },
+  {
+   "name": "way in",
+   "at": [-115, 30, 225],
+   "color": [1, 0.5, 0.15],
+   "candela": 2.6,
+   "radius": 400
+  },
+  {
+   "name": "the inspector",
+   "at": [-575, 135, 215],
+   "color": [1, 0.62, 0.34],
+   "candela": 6.2,
+   "radius": 440
+  },
+  {
+   "name": "health and safety",
+   "at": [-650, 20, 235],
+   "color": [1, 0.3, 0.06],
+   "candela": 2.8,
+   "radius": 400
+  },
+  {
+   "name": "lost property",
+   "at": [-635, 335, 245],
+   "color": [1, 0.3, 0.06],
+   "candela": 2.6,
+   "radius": 320
+  },
+  {
+   "name": "the picket line",
+   "at": [-600, 135, 80],
+   "color": [1, 0.36, 0.07],
+   "candela": 2.2,
+   "radius": 260
+  },
+  {
+   "name": "the chute",
+   "at": [-285, 130, 490],
+   "color": [1, 0.62, 0.16],
+   "candela": 4,
+   "radius": 450
+  },
+  {
+   "name": "heads to let",
+   "at": [-175, 295, 485],
+   "color": [1, 0.62, 0.34],
+   "candela": 4.4,
+   "radius": 420
+  },
+  {
+   "name": "table for two",
+   "at": [-175, 187, 505],
+   "color": [1, 0.5, 0.15],
+   "candela": 2,
+   "radius": 340
+  },
+  {
+   "name": "low table",
+   "at": [-620, 300, 475],
+   "color": [1, 0.3, 0.06],
+   "candela": 4,
+   "radius": 440
+  },
+  {
+   "name": "regulars",
+   "at": [-330, 15, 535],
+   "color": [1, 0.5, 0.15],
+   "candela": 2.6,
+   "radius": 400
+  },
+  {
+   "name": "show home",
+   "at": [-550, 45, 475],
+   "color": [1, 0.62, 0.34],
+   "candela": 2.8,
+   "radius": 360
+  },
+  {
+   "name": "Grandma",
+   "at": [-315, 115, 815],
+   "color": [1, 0.62, 0.34],
+   "candela": 2.6,
+   "radius": 460
+  },
+  {
+   "name": "bunk beds",
+   "at": [-560, 305, 725],
+   "color": [1, 0.5, 0.15],
+   "candela": 4.6,
+   "radius": 420
+  },
+  {
+   "name": "bedtime story",
+   "at": [-320, 320, 725],
+   "color": [1, 0.62, 0.16],
+   "candela": 1.8,
+   "radius": 280
+  },
+  {
+   "name": "departures",
+   "at": [-155, 200, 765],
+   "color": [1, 0.5, 0.15],
+   "candela": 3.6,
+   "radius": 400
+  },
+  {
+   "name": "top of the stairs",
+   "at": [-590, -45, 755],
+   "color": [1, 0.5, 0.15],
+   "candela": 2.6,
+   "radius": 360
+  },
+  {
+   "name": "postcards",
+   "at": [-135, 55, 775],
+   "color": [1, 0.62, 0.34],
+   "candela": 3,
+   "radius": 300
+  },
+  {
+   "name": "the needles",
+   "at": [60, -40, 1120],
+   "color": [1, 0.3, 0.06],
+   "candela": 8,
+   "radius": 650
+  },
+  {
+   "name": "the steamer",
+   "at": [-690, -60, 1160],
+   "color": [1, 0.5, 0.15],
+   "candela": 7,
+   "radius": 650
+  },
+  {
+   "name": "neon left",
+   "at": [175, -20, 435],
+   "color": [1, 0.3, 0.06],
+   "candela": 5.2,
+   "radius": 700
+  },
+  {
+   "name": "neon right",
+   "at": [175, 340, 435],
+   "color": [1, 0.3, 0.06],
+   "candela": 5.2,
+   "radius": 700
+  },
+  {
+   "name": "neon bowl",
+   "at": [135, -255, 505],
+   "color": [1, 0.1, 0.05],
+   "candela": 3,
+   "radius": 500
+  },
+  {
+   "name": "over the ducks",
+   "at": [35, 180, 235],
+   "color": [1, 0.62, 0.34],
+   "candela": 2.4,
+   "radius": 320
+  },
+  {
+   "name": "customers",
+   "at": [230, 250, 210],
+   "color": [1, 0.5, 0.15],
+   "candela": 2.4,
+   "radius": 360
+  },
+  {
+   "name": "lantern door",
+   "at": [135, -98, 245],
+   "color": [1, 0.3, 0.06],
+   "candela": 3.4,
+   "radius": 500
+  },
+  {
+   "name": "lantern corner",
+   "at": [140, 475, 240],
+   "color": [1, 0.3, 0.06],
+   "candela": 3.4,
+   "radius": 500
+  },
+  {
+   "name": "lantern yard",
+   "at": [-900, 420, 240],
+   "color": [1, 0.3, 0.06],
+   "candela": 4,
+   "radius": 650
+  },
+  {
+   "name": "flood",
+   "at": [-440, 630, 440],
+   "color": [1, 0.62, 0.16],
+   "candela": 5,
+   "radius": 650
+  },
+  {
+   "name": "bowl on wheels",
+   "at": [-260, 740, 190],
+   "color": [1, 0.5, 0.15],
+   "candela": 3,
+   "radius": 500
+  },
+  {
+   "name": "grease fire in the pipe",
+   "at": [-375, -345, 1000],
+   "color": [1, 0.45, 0.1],
+   "candela": 5,
+   "radius": 650
+  },
+  {
+   "name": "extractor",
+   "at": [-170, -320, 220],
+   "color": [1, 0.3, 0.06],
+   "candela": 3.6,
+   "radius": 600
+  },
+  {
+   "name": "pipe",
+   "at": [-340, -490, 600],
+   "color": [1, 0.5, 0.15],
+   "candela": 5.4,
+   "radius": 750
+  },
+  {
+   "name": "gentleman",
+   "at": [-1300, 400, 230],
+   "color": [1, 0.5, 0.15],
+   "candela": 7,
+   "radius": 650
+  },
+  {
+   "name": "tail",
+   "at": [-1070, -90, 520],
+   "color": [1, 0.3, 0.06],
+   "candela": 4.6,
+   "radius": 700
+  },
+  {
+   "name": "Grandpa",
+   "at": [-70, 60, 1340],
+   "color": [1, 0.62, 0.34],
+   "candela": 9,
+   "radius": 560
+  },
+  {
+   "name": "fire brigade",
+   "at": [-320, -600, 250],
+   "color": [1, 0.3, 0.06],
+   "candela": 9,
+   "radius": 700
+  }
+ ],
+ "flames": [
+  {
+   "name": "vat",
+   "at": [-290, 235, 22],
+   "height_cm": 51,
+   "radius_cm": 76,
+   "parts": ["SM_D_ghoodles_fire_vat1", "SM_D_ghoodles_fire_vat2"]
+  },
+  {
+   "name": "wok",
+   "at": [-437, 400, 103],
+   "height_cm": 80,
+   "radius_cm": 27,
+   "parts": ["SM_D_ghoodles_fire_wok1", "SM_D_ghoodles_fire_wok2"]
+  },
+  {
+   "name": "strike",
+   "at": [-622, 162, 27],
+   "height_cm": 30,
+   "radius_cm": 7,
+   "parts": ["SM_D_ghoodles_fire_strike1", "SM_D_ghoodles_fire_strike2"]
+  },
+  {
+   "name": "pipe",
+   "at": [-375, -295, 966],
+   "height_cm": 92,
+   "radius_cm": 28,
+   "parts": ["SM_D_ghoodles_fire_pipe1", "SM_D_ghoodles_fire_pipe2"]
+  }
+ ],
+ "moving": [
+  {
+   "part": "SM_D_ghoodles_fan",
+   "type": "rotate",
+   "pivot": [-142, 235, 278],
+   "axis": "Z",
+   "degrees_per_second": -75
+  },
+  {
+   "part": "SM_D_ghoodles_needle1",
+   "type": "swing",
+   "pivot": [-299, 269, 1205],
+   "axis": "X",
+   "degrees": 2.3,
+   "seconds_per_swing": 3.31
+  },
+  {
+   "part": "SM_D_ghoodles_needle2",
+   "type": "swing",
+   "pivot": [-290, 51, 1205],
+   "axis": "X",
+   "degrees": 2.3,
+   "seconds_per_swing": 3.31
+  }
+ ],
+ "steam": [
+  {
+   "name": "steam from the vat",
+   "at": [-290, 235, 125],
+   "direction": [0, 0, 1],
+   "width_cm": 110,
+   "height_cm": 170,
+   "strength": 1
+  },
+  {
+   "name": "cigarette",
+   "at": [-245, 338, 160],
+   "direction": [0, 0, 1],
+   "width_cm": 5,
+   "height_cm": 60,
+   "strength": 0.6
+  },
+  {
+   "name": "smoke from the wok",
+   "at": [-432, 400, 190],
+   "direction": [0, 0, 1],
+   "width_cm": 50,
+   "height_cm": 120,
+   "strength": 0.8
+  },
+  {
+   "name": "chimney of the show home",
+   "at": [-447, 167, 492],
+   "direction": [0, 0, 1],
+   "width_cm": 6,
+   "height_cm": 80,
+   "strength": 0.6
+  },
+  {
+   "name": "steam from the pot",
+   "at": [-450, 390, 430],
+   "direction": [0, 0.2, 1],
+   "width_cm": 60,
+   "height_cm": 110,
+   "strength": 0.7
+  },
+  {
+   "name": "steam over the flood",
+   "at": [-450, 500, 500],
+   "direction": [0, 0.3, 1],
+   "width_cm": 60,
+   "height_cm": 220,
+   "strength": 0.7
+  },
+  {
+   "name": "smoke from the extractor",
+   "at": [-375, -295, 1025],
+   "direction": [0, 0, 1],
+   "width_cm": 50,
+   "height_cm": 320,
+   "strength": 0.9
+  }
+ ],
+ "credits": ["Design, model and code made for Spectralvania. Characters and artwork belong to Spectralvania.", "Craft studied from davethegun's buildings. No geometry, code or drawings of theirs are used.", "Rock Face texture by Greg Zaal and Dario Barresi, Rough Wood texture by Rob Tuytel, Poly Haven, CC0.", "Moss texture from the Spectralvania town textures. Wool, plaster, metal, pictures and printed signs are drawn by the code.", "Fonts: Chango, Grenze Gotisch and Mansalva, SIL Open Font License 1.1.", "Browser page: three.js and three-mesh-bvh, MIT."]
+}
